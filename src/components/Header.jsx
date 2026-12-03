@@ -99,26 +99,6 @@ const Header = () => {
     onClick={() => {
       if (location.pathname === "/") {
         document
-          .getElementById("notes")
-          ?.scrollIntoView({ behavior: "smooth" })
-      } else {
-        navigate("/")
-        setTimeout(() => {
-          document
-            .getElementById("notes")
-            ?.scrollIntoView({ behavior: "smooth" })
-        }, 100)
-      }
-    }}
-    className="w-full rounded-full border border-blue-400 px-5 py-3 text-sm font-semibold transition duration-300 hover:-translate-y-1 hover:bg-blue-400 hover:text-slate-900 hover:shadow-[0_10px_24px_rgba(96,165,250,0.25)] cursor-pointer sm:w-auto sm:px-7 sm:text-base"
-  >
-    View Notes
-  </button>
-
-  <button
-    onClick={() => {
-      if (location.pathname === "/") {
-        document
           .getElementById("contact")
           ?.scrollIntoView({ behavior: "smooth" })
       } else {
