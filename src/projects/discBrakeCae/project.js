@@ -1,4 +1,4 @@
-import cover from "./cover.png";
+import cover from "./temperatureResult.png";
 
 const project = {
   id: "discBrakeCae",

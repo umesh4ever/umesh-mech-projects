@@ -12,6 +12,8 @@ import Truck from "./truck/Truck";
 import truck from "./truck/project";
 import ShockAbsorber from "./shockAbsorber/ShockAbsorber";
 import shockAbsorber from "./shockAbsorber/project";
+import DWSS from "./DWSS/DWSS";
+import dwss from "./DWSS/project";
 
 const projects = [
   { ...discBrake, component: DiscBrake },
@@ -21,6 +23,7 @@ const projects = [
   { ...shockAbsorber, component: ShockAbsorber },
   { ...truck, component: Truck },
   { ...drs, component: Drs },
+  { ...dwss, component: DWSS },
 ];
 
 export default projects;

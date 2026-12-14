@@ -8,7 +8,7 @@ export default function Drs() {
   return (
     <section className="w-full bg-slate-200 px-6 py-16">
       <div className="mx-auto max-w-4xl space-y-10 text-center">
-        <h1 className="text-4xl font-bold font-serif lg:text-6xl">Drag Reduction System (DRS)</h1>
+        <h1 className="text-4xl font-bold lg:text-6xl">Drag Reduction System (DRS)</h1>
         <div className="rounded-xl bg-slate-800 p-10 text-white shadow-xl">
           <h2 className="text-3xl font-bold">Work In Progress</h2>
           <p className="mt-4 text-xl">90% complete</p>
