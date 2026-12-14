@@ -70,7 +70,7 @@ const Header = () => {
         </h2>
 
         <p className="md:text-lg text-gray-300 text-lg max-w-2xl leading-relaxed">
-          I design, model, and simulate mechanical systems — from detailed CAD assemblies and mechanisms to CFD and structural analysis. My work combines Siemens NX, Fusion 360, and ANSYS to turn engineering concepts into detailed, testable models.
+          I like understanding how things work, figuring out how they're designed, and bringing ideas to life through engineering. From mechanical assemblies and automotive systems to simulation, I'm always curious about what's happening beneath the surface.
         </p>
 
         <div className="grid w-full max-w-sm grid-cols-1 gap-3 pt-6 sm:flex sm:max-w-none sm:flex-wrap sm:justify-center sm:gap-4">

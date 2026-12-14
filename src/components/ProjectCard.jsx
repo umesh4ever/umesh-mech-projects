@@ -46,7 +46,7 @@ const ProjectCard = ({ id, title, cover, type, status, progress }) => {
         <div className="h-28 w-full bg-slate-700 sm:h-40" aria-hidden="true" />
       )}
 
-      <span className={`absolute right-3 top-3 z-20 rounded-full border px-2 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm ${style.badge}`}>
+      <span className={`absolute right-2 top-2 z-20 rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide backdrop-blur-sm sm:right-3 sm:top-3 sm:px-2 sm:py-1 sm:text-[10px] sm:tracking-wider ${style.badge}`}>
         {currentStatus === "complete" ? "Complete" : "In progress"}
       </span>
 

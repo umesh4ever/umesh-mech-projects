@@ -2,11 +2,11 @@ const About = () => {
 
   const skills = [
     "Siemens NX",
-    "ANSYS",
+    "ANSYS Workbench",
     "Fusion 360",
-    "Assembly design",
+    "CAD & Assembly Design",
     "Engineering Drawing",
-    "PyAnsys",
+    "Python",
   ]
 
   return (
@@ -22,11 +22,11 @@ const About = () => {
           </h2>
 
           <p className="text-gray-600 text-lg leading-relaxed">
-            I am a Mechanical Engineering student focused on mechanical design, CAD modelling, and engineering simulation. I enjoy turning mechanical concepts into detailed models and studying how they move, behave, and perform.
+            I'm a final-year Mechanical Engineering student at Netaji Subhas University of Technology (NSUT), New Delhi, with an interest in mechanical design, automotive systems, and engineering simulation.
           </p>
 
           <p className="text-gray-600 text-lg leading-relaxed">
-            My work uses Siemens NX, Fusion 360, and ANSYS, covering mechanical assemblies, mechanisms, automotive systems, CFD, FEM, and structural analysis. I aim to combine design and simulation to build better-engineered systems.
+            I work with Siemens NX, Fusion 360, and ANSYS, developing CAD models, mechanical assemblies, and simulation-based engineering projects. I've also gained practical CAD modelling experience through freelance work, alongside academic projects and hands-on CAE training.
           </p>
 
         </div>

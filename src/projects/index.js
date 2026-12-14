@@ -16,14 +16,14 @@ import DWSS from "./DWSS/DWSS";
 import dwss from "./DWSS/project";
 
 const projects = [
+  { ...dwss, component: DWSS },
   { ...discBrake, component: DiscBrake },
-  { ...discBrakeCae, component: DiscBrakeCae },
-  { ...cmm, component: Cmm },
-  { ...geneva, component: Geneva },
   { ...shockAbsorber, component: ShockAbsorber },
+  { ...geneva, component: Geneva },
+  { ...cmm, component: Cmm },
+  { ...discBrakeCae, component: DiscBrakeCae },
   { ...truck, component: Truck },
   { ...drs, component: Drs },
-  { ...dwss, component: DWSS },
 ];
 
 export default projects;
